@@ -1,19 +1,19 @@
+
 <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>JFT Mock Test</title>
-<link rel="stylesheet" href="style.css?v=20261219-mobile-fix">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miraisen JFT Mock Test - くだもの</title>
+<link rel="stylesheet" href="style.css?v=20261219-2">
 </head>
 
 <body>
-<div id="appShell">
 
 <div class="top">
   <div id="questionInfo"><b>Question: 1</b><br><b>Section: Script and Vocabulary</b></div>
   <div class="timer">◴ Section Time Remaining<br><b id="time">60:00</b></div>
-  <button class="finish">Finish Section</button>
+  <button class="finish" type="button">Finish Section</button>
 </div>
 
 <div class="green">
@@ -34,37 +34,41 @@
 
   <div class="content">
     <div class="question-panel">
-    <div class="inst" id="questionText"></div>
+      <div class="inst" id="questionText"></div>
 
-    <div class="lang">
-      <button onclick="openLanguage1()">🖼 Your Language 1 ↗</button>
-    </div>
+      <div class="lang">
+        <button onclick="openLanguage1()">🖼 Your Language 1 ↗</button>
+      </div>
 
-    <div class="image" id="questionImageBox">
-      <img id="questionImage" src="" alt="">
-    </div>
+      <div class="image" id="questionImageBox">
+        <img id="questionImage" src="" alt="">
+      </div>
 
-    <div id="audioBox">
-      <audio id="audioPlayer" controls preload="auto">
-        <source id="audioSource" src="" type="audio/mpeg">
-        Your browser does not support the audio element.
-      </audio>
-    </div>
+      <div id="audioBox">
+        <button id="playAudioBtn" type="button" hidden>▶ Play Audio</button>
+        <audio id="audioPlayer" preload="auto" hidden>
+          <source id="audioSource" src="" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
 
-    <div id="speakerBox">
-      <img id="speakerImg" src="" alt="">
-    </div>
+      <div id="speakerBox">
+        <img id="speakerImg" src="" alt="">
+      </div>
 
-    <div id="optionContainer"></div>
+      <div id="optionContainer"></div>
     </div>
   </div>
 </div>
 
 <div class="footer">
-  <div class="icons">⚙ ▦</div>
+  <div class="footer-tools">
+    <span class="icons">⚙ ▦</span>
+    <button id="fullscreenBtn" type="button" hidden>Full Screen</button>
+  </div>
   <div>
-    <button id="flagBtn">⚑</button>
-    <button id="backBtn">‹ Back</button>
+    <button id="flagBtn" type="button" aria-label="Flag question" aria-pressed="false">⚑</button>
+    <button id="backBtn" type="button" disabled>‹ Back</button>
     <button id="nextBtn">Next ›</button>
   </div>
 </div>
@@ -113,16 +117,16 @@
         <p id="unansweredText"></p>
         <p id="percentText"></p>
 
-        <div id="sectionPercentText"></div>
-        <button type="button" class="resultFinishBtn" id="resultFinishBtn" onclick="location.reload()">Finish</button>
+        <button onclick="location.reload()">
+            Finish
+        </button>
 
     </div>
 
 </div>
 
-</div>
-<script src="questions.js?v=20261219-mobile-fix"></script>
-<script src="script.js?v=20261219-mobile-fix"></script>
+<script src="questions.js?v=20261219-2"></script>
+<script src="script.js?v=20261219-2"></script>
 
 </body>
 </html>
