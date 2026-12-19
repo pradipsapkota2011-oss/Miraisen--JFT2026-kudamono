@@ -1,14 +1,14 @@
-
 <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>JFT Mock Test</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261219-mobile-fix">
 </head>
 
 <body>
+<div id="appShell">
 
 <div class="top">
   <div id="questionInfo"><b>Question: 1</b><br><b>Section: Script and Vocabulary</b></div>
@@ -33,6 +33,7 @@
   <div class="palette" id="palette"></div>
 
   <div class="content">
+    <div class="question-panel">
     <div class="inst" id="questionText"></div>
 
     <div class="lang">
@@ -55,6 +56,7 @@
     </div>
 
     <div id="optionContainer"></div>
+    </div>
   </div>
 </div>
 
@@ -111,16 +113,16 @@
         <p id="unansweredText"></p>
         <p id="percentText"></p>
 
-        <button onclick="location.reload()">
-            Finish
-        </button>
+        <div id="sectionPercentText"></div>
+        <button type="button" class="resultFinishBtn" id="resultFinishBtn" onclick="location.reload()">Finish</button>
 
     </div>
 
 </div>
 
-<script src="questions.js"></script>
-<script src="script.js"></script>
+</div>
+<script src="questions.js?v=20261219-mobile-fix"></script>
+<script src="script.js?v=20261219-mobile-fix"></script>
 
 </body>
 </html>
