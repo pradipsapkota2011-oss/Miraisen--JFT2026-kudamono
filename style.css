@@ -519,3 +519,41 @@ img { max-width: 100%; height: auto; }
   .palette .qbtn { width: 25px; }
   .content { padding: 6px; }
 }
+
+
+/* Mobile layout: keep header and navigation in view inside appShell. */
+#appShell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+#appShell .main { flex: 1 1 0; min-height: 0; }
+#appShell .footer { flex-shrink: 0; }
+.question-panel { min-width: 0; }
+.question-panel img { max-width: 100%; object-fit: contain; }
+.footer > div:last-child { display: flex; gap: 5px; margin-left: auto; flex-shrink: 0; }
+#resultPage { overflow-y: auto; }
+@media (max-width:600px) {
+  #appShell { height: 100%; height: 100dvh; }
+  .main { min-height: 0; }
+  .question-panel .image {
+    width: 100%;
+    margin: 12px auto 16px;
+  }
+  .question-panel .image img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: min(210px, 33vh);
+    margin: 0 auto;
+    object-fit: contain;
+  }
+  .footer { min-height: 46px; padding: 6px; }
+  .footer button { min-height: 34px; white-space: nowrap; }
+  .sections, .palette, .content { overscroll-behavior-y: contain; }
+}
+
